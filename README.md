@@ -46,7 +46,7 @@ Everything is on the [releases page](https://github.com/fabwaseem/filewren/relea
 |---|---|
 | Windows 10 or 11, 64-bit | `…x64-setup.exe` |
 | Linux, 64-bit Intel or AMD | `.AppImage`, `.deb` or `.rpm` |
-| macOS, Apple silicon | `…aarch64.dmg` |
+| macOS | Not in 0.1.0: no Mac build machine was free |
 
 A system whose build failed for a release is missing from its files. There is no build for Intel Macs yet.
 
