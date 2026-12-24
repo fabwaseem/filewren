@@ -1,0 +1,18 @@
+name: Bug report
+description: Something in Filewren does not work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the steps, what you expected and what you saw. Never attach real letters or statements. The sample archive is made for this.
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: Version, description: "In Settings, under About.", placeholder: 0.1.0 }
+    validations: { required: true }
+  - type: input
+    id: system
+    attributes: { label: System, placeholder: "Windows 11, Fedora with GNOME, macOS on Apple silicon" }
+    validations: { required: true }

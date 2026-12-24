@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect x="16" y="16" width="480" height="480" rx="92" fill="#4b5a4e"/>
+  <path d="M116 88h212l68 66v170H116z" fill="#f1d9a2"/>
+  <path d="M328 88v66h68z" fill="#c9a662"/>
+  <rect x="152" y="130" width="124" height="38" rx="6" fill="#a62b22"/>
+  <path d="M152 200h196M152 232h150" stroke="#2a241b" stroke-width="14" stroke-linecap="round" opacity=".5"/>
+  <path d="M64 270h384v154a24 24 0 0 1-24 24H88a24 24 0 0 1-24-24z" fill="#e9dfc9"/>
+  <path d="M64 270h384v16H64z" fill="#fffaf0"/>
+  <path d="M64 424a24 24 0 0 0 24 24h336a24 24 0 0 0 24-24v-10H64z" fill="#b9a67f"/>
+  <!-- the wren: round body, short beak, tail cocked straight up -->
+  <path d="M328 292l24 6-22 62c-4 34-34 54-70 54-42 0-72-24-76-58-2-10-3-18-1-26l-29-9 31-10c8-20 26-32 48-32 24 0 38 12 50 26 12 12 24 12 34 0z" fill="#2a241b"/>
+  <circle cx="216" cy="313" r="8" fill="#f1d9a2"/>
+  <path d="M244 352c14 22 44 24 62 2" stroke="#e9dfc9" stroke-width="9" fill="none" stroke-linecap="round" opacity=".75"/>
+</svg>

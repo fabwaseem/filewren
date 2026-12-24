@@ -1,0 +1,591 @@
+{
+ "papers": [
+  {
+   "file": "tarnbrook-2026-01.pdf",
+   "days_ago": 345,
+   "remind": [],
+   "slip": {
+    "date": "2026-01-14",
+    "sender": "Tarnbrook Water",
+    "kind": "Bill",
+    "amount": {
+     "minor": 6420,
+     "currency": "GBP"
+    },
+    "tags": [
+     "water"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "tarnbrook-2026-04.pdf",
+   "days_ago": 255,
+   "remind": [],
+   "slip": {
+    "date": "2026-04-14",
+    "sender": "Tarnbrook Water",
+    "kind": "Bill",
+    "amount": {
+     "minor": 7115,
+     "currency": "GBP"
+    },
+    "tags": [
+     "water"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "tarnbrook-2026-07.pdf",
+   "days_ago": 165,
+   "remind": [],
+   "slip": {
+    "date": "2026-07-14",
+    "sender": "Tarnbrook Water",
+    "kind": "Bill",
+    "amount": {
+     "minor": 4388,
+     "currency": "GBP"
+    },
+    "tags": [
+     "water"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "tarnbrook-2026-10.pdf",
+   "days_ago": 75,
+   "remind": [],
+   "slip": {
+    "date": "2026-10-14",
+    "sender": "Tarnbrook Water",
+    "kind": "Bill",
+    "amount": {
+     "minor": 5872,
+     "currency": "GBP"
+    },
+    "tags": [
+     "water"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "heliotrope-energy-2026-03.pdf",
+   "days_ago": 290,
+   "remind": [],
+   "slip": {
+    "date": "2026-03-02",
+    "sender": "Heliotrope Energy",
+    "kind": "Bill",
+    "amount": {
+     "minor": 13890,
+     "currency": "GBP"
+    },
+    "tags": [
+     "electricity"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "heliotrope-energy-2026-06.pdf",
+   "days_ago": 200,
+   "remind": [],
+   "slip": {
+    "date": "2026-06-02",
+    "sender": "Heliotrope Energy",
+    "kind": "Bill",
+    "amount": {
+     "minor": 9410,
+     "currency": "GBP"
+    },
+    "tags": [
+     "electricity"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "heliotrope-energy-2026-09.pdf",
+   "days_ago": 108,
+   "remind": [],
+   "slip": {
+    "date": "2026-09-02",
+    "sender": "Heliotrope Energy",
+    "kind": "Bill",
+    "amount": {
+     "minor": 8875,
+     "currency": "GBP"
+    },
+    "tags": [
+     "electricity"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "home-policy.pdf",
+   "days_ago": 320,
+   "remind": [
+    [
+     "renewal",
+     41,
+     30
+    ]
+   ],
+   "slip": {
+    "date": "2026-02-08",
+    "sender": "Hollis & Wren Mutual",
+    "kind": "Insurance policy",
+    "amount": {
+     "minor": 31840,
+     "currency": "GBP"
+    },
+    "title": "Home insurance",
+    "tags": [
+     "home"
+    ]
+   },
+   "drawer": "Insurance"
+  },
+  {
+   "file": "home-policy-2025.pdf",
+   "days_ago": 683,
+   "remind": [],
+   "slip": {
+    "date": "2025-02-09",
+    "sender": "Hollis & Wren Mutual",
+    "kind": "Insurance policy",
+    "amount": {
+     "minor": 27490,
+     "currency": "GBP"
+    },
+    "title": "Home insurance",
+    "tags": [
+     "home"
+    ]
+   },
+   "drawer": "Insurance"
+  },
+  {
+   "file": "broadband.pdf",
+   "days_ago": 672,
+   "remind": [],
+   "slip": {
+    "date": "2025-02-20",
+    "sender": "Skylark Broadband",
+    "kind": "Contract",
+    "amount": {
+     "minor": 3150,
+     "currency": "GBP"
+    },
+    "title": "Broadband contract",
+    "tags": [
+     "internet"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "car-policy.pdf",
+   "days_ago": 219,
+   "remind": [
+    [
+     "renewal",
+     146,
+     30
+    ]
+   ],
+   "slip": {
+    "date": "2026-05-19",
+    "sender": "Hollis & Wren Mutual",
+    "kind": "Insurance policy",
+    "amount": {
+     "minor": 41275,
+     "currency": "GBP"
+    },
+    "title": "Motor insurance",
+    "tags": [
+     "car"
+    ]
+   },
+   "drawer": "Insurance"
+  },
+  {
+   "file": "payslip-2026-08.pdf",
+   "days_ago": 115,
+   "remind": [],
+   "slip": {
+    "date": "2026-08-31",
+    "sender": "Pemberley Joinery Ltd",
+    "kind": "Payslip",
+    "amount": {
+     "minor": 235168,
+     "currency": "GBP"
+    },
+    "tags": [
+     "salary"
+    ]
+   },
+   "drawer": "Work"
+  },
+  {
+   "file": "payslip-2026-09.pdf",
+   "days_ago": 85,
+   "remind": [],
+   "slip": {
+    "date": "2026-09-30",
+    "sender": "Pemberley Joinery Ltd",
+    "kind": "Payslip",
+    "amount": {
+     "minor": 235168,
+     "currency": "GBP"
+    },
+    "tags": [
+     "salary"
+    ]
+   },
+   "drawer": "Work"
+  },
+  {
+   "file": "payslip-2026-10.pdf",
+   "days_ago": 55,
+   "remind": [],
+   "slip": {
+    "date": "2026-10-31",
+    "sender": "Pemberley Joinery Ltd",
+    "kind": "Payslip",
+    "amount": {
+     "minor": 235168,
+     "currency": "GBP"
+    },
+    "tags": [
+     "salary"
+    ]
+   },
+   "drawer": "Work"
+  },
+  {
+   "file": "payslip-2026-11.pdf",
+   "days_ago": 25,
+   "remind": [],
+   "slip": {
+    "date": "2026-11-30",
+    "sender": "Pemberley Joinery Ltd",
+    "kind": "Payslip",
+    "amount": {
+     "minor": 235168,
+     "currency": "GBP"
+    },
+    "tags": [
+     "salary"
+    ]
+   },
+   "drawer": "Work"
+  },
+  {
+   "file": "tax-notice.pdf",
+   "days_ago": 120,
+   "remind": [
+    [
+     "payment",
+     38,
+     14
+    ]
+   ],
+   "slip": {
+    "date": "2026-08-21",
+    "sender": "Office of Revenue",
+    "kind": "Tax notice",
+    "amount": {
+     "minor": 43000,
+     "currency": "GBP"
+    },
+    "title": "Tax calculation 2025 to 2026",
+    "tags": [
+     "tax 2026"
+    ]
+   },
+   "drawer": "Tax"
+  },
+  {
+   "file": "dentist.pdf",
+   "days_ago": 196,
+   "remind": [],
+   "slip": {
+    "date": "2026-06-11",
+    "sender": "Fernbridge Dental Practice",
+    "kind": "Medical letter",
+    "amount": {
+     "minor": 56900,
+     "currency": "GBP"
+    },
+    "title": "Estimate for a crown",
+    "tags": [
+     "teeth"
+    ]
+   },
+   "drawer": "Health"
+  },
+  {
+   "file": "washing-machine.pdf",
+   "days_ago": 400,
+   "remind": [
+    [
+     "warranty",
+     93,
+     30
+    ]
+   ],
+   "slip": {
+    "date": "2025-03-27",
+    "sender": "Brightwell Appliances",
+    "kind": "Warranty",
+    "amount": {
+     "minor": 48900,
+     "currency": "GBP"
+    },
+    "title": "Aquila washing machine",
+    "tags": [
+     "kitchen"
+    ]
+   },
+   "drawer": "Warranties"
+  },
+  {
+   "file": "bank-statement-07.pdf",
+   "days_ago": 144,
+   "remind": [],
+   "slip": {
+    "date": "2026-07-31",
+    "sender": "Kingsmere Savings Bank",
+    "kind": "Bank statement",
+    "tags": []
+   },
+   "drawer": "Money"
+  },
+  {
+   "file": "bank-statement-08.pdf",
+   "days_ago": 113,
+   "remind": [],
+   "slip": {
+    "date": "2026-08-31",
+    "sender": "Kingsmere Savings Bank",
+    "kind": "Bank statement",
+    "tags": []
+   },
+   "drawer": "Money"
+  },
+  {
+   "file": "bank-statement-09.pdf",
+   "days_ago": 83,
+   "remind": [],
+   "slip": {
+    "date": "2026-09-30",
+    "sender": "Kingsmere Savings Bank",
+    "kind": "Bank statement",
+    "tags": []
+   },
+   "drawer": "Money"
+  },
+  {
+   "file": "bank-statement.pdf",
+   "days_ago": 22,
+   "remind": [],
+   "slip": {
+    "date": "2026-11-30",
+    "sender": "Kingsmere Savings Bank",
+    "kind": "Bank statement",
+    "tags": []
+   },
+   "drawer": "Money"
+  },
+  {
+   "file": "school.pdf",
+   "days_ago": 12,
+   "remind": [
+    [
+     "reply",
+     22,
+     3
+    ]
+   ],
+   "slip": {
+    "date": "2026-12-09",
+    "sender": "Fernbridge Primary School",
+    "kind": "Letter",
+    "title": "Spring term dates",
+    "tags": [
+     "school"
+    ]
+   },
+   "drawer": "Family"
+  },
+  {
+   "file": "garage.pdf",
+   "days_ago": 80,
+   "remind": [
+    [
+     "service",
+     9,
+     14
+    ]
+   ],
+   "slip": {
+    "date": "2026-10-05",
+    "sender": "Ravelin Garage",
+    "kind": "Invoice",
+    "amount": {
+     "minor": 25404,
+     "currency": "GBP"
+    },
+    "title": "Yearly service and brake pads",
+    "tags": [
+     "car"
+    ]
+   },
+   "drawer": "Car"
+  },
+  {
+   "file": "rent-guarantee.pdf",
+   "days_ago": 112,
+   "remind": [
+    [
+     "expiry",
+     251,
+     45
+    ]
+   ],
+   "slip": {
+    "date": "2026-09-01",
+    "sender": "Ignatius Bellweather",
+    "kind": "Contract",
+    "amount": {
+     "minor": 43000,
+     "currency": "GBP"
+    },
+    "title": "Lodger agreement",
+    "tags": [
+     "back room"
+    ]
+   },
+   "drawer": "Household"
+  },
+  {
+   "file": "Scan 0001.pdf",
+   "days_ago": 0,
+   "remind": [],
+   "slip": {}
+  },
+  {
+   "file": "photo receipt.jpg",
+   "days_ago": 0,
+   "remind": [],
+   "slip": {}
+  },
+  {
+   "file": "Kaufvertrag Fahrrad.pdf",
+   "days_ago": 0,
+   "remind": [],
+   "slip": {}
+  },
+  {
+   "file": "IMG_2207.jpg",
+   "days_ago": 0,
+   "remind": [],
+   "slip": {}
+  },
+  {
+   "file": "bibliotheque.pdf",
+   "days_ago": 0,
+   "remind": [],
+   "slip": {}
+  },
+  {
+   "file": "garage reminder.pdf",
+   "days_ago": 0,
+   "remind": [],
+   "slip": {}
+  }
+ ],
+ "searches": [
+  [
+   "Water bills",
+   "from:\"Tarnbrook Water\""
+  ],
+  [
+   "Paid over £100",
+   "over:100"
+  ],
+  [
+   "Everything about the car",
+   "corvane"
+  ]
+ ],
+ "rules": [
+  [
+   "text",
+   "fernbridgegrocers.example",
+   "sender",
+   "Fernbridge Grocers"
+  ],
+  [
+   "sender",
+   "Tarnbrook Water",
+   "kind",
+   "Bill"
+  ],
+  [
+   "sender",
+   "Heliotrope Energy",
+   "drawer",
+   "Household"
+  ],
+  [
+   "sender",
+   "Ravelin Garage",
+   "drawer",
+   "Car"
+  ],
+  [
+   "sender",
+   "Hollis & Wren Mutual",
+   "drawer",
+   "Insurance"
+  ],
+  [
+   "sender",
+   "Pemberley Joinery Ltd",
+   "drawer",
+   "Work"
+  ],
+  [
+   "sender",
+   "Tarnbrook Water",
+   "drawer",
+   "Household"
+  ],
+  [
+   "sender",
+   "Tarnbrook Water",
+   "tag",
+   "water"
+  ]
+ ],
+ "bundle": [
+  "Tax year 2026",
+  "Tax",
+  "payslip",
+  [
+   "payslip-2026-08.pdf",
+   "payslip-2026-09.pdf",
+   "payslip-2026-10.pdf",
+   "payslip-2026-11.pdf",
+   "tax-notice.pdf",
+   "rent-guarantee.pdf"
+  ]
+ ]
+}

@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.ps1 text eol=lf
+*.png binary
+*.webp binary
+*.ico binary
+*.icns binary
+*.pdf binary
+*.jpg binary
+*.ttf binary
+THIRD-PARTY.md linguist-generated -diff
+pnpm-lock.yaml linguist-generated
+Cargo.lock linguist-generated

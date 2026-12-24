@@ -1,0 +1,3 @@
+# The linker that ships with Rust is several times faster than the default one.
+[target.x86_64-pc-windows-msvc]
+linker = "rust-lld.exe"

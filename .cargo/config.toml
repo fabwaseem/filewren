@@ -1,0 +1,5 @@
+# Tesseract and Leptonica are compiled once into .native (see docs/DEVELOPMENT.md).
+[env]
+TESSERACT_RS_CACHE_DIR = { value = ".native", relative = true }
+TESSERACT_RS_TESSDATA_VARIANT = "fast"
+TESSERACT_RS_TESSDATA_LANGUAGES = "eng,deu,fra,spa,ita,nld,por,pol"

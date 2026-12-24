@@ -1,0 +1,52 @@
+{
+  "name": "filewren",
+  "private": true,
+  "version": "0.1.0",
+  "author": "Waseem Anjum (https://fabwaseem.com/)",
+  "license": "AGPL-3.0-only",
+  "homepage": "https://fabwaseem.com/",
+  "repository": "github:fabwaseem/filewren",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "tauri": "tauri",
+    "binaries": "node tools/fetch.mjs",
+    "headers": "node tools/headers.mjs"
+  },
+  "dependencies": {
+    "@base-ui/react": "^1.10.0",
+    "@fontsource-variable/mulish": "^5.3.1",
+    "@fontsource/courier-prime": "^5.3.1",
+    "@tanstack/react-query": "^5.108.9",
+    "@tanstack/react-virtual": "^3.15.4",
+    "@tauri-apps/api": "2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "clsx": "^2.1.1",
+    "motion": "^15.0.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.1"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@expo-google-fonts/courier-prime": "^0.4.1",
+    "@expo-google-fonts/mulish": "^0.4.2",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tauri-apps/cli": "2.13.1",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "axe-core": "^4.14.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "7.1.2",
+    "vite": "8.4.5",
+    "vitest": "^5.1.2"
+  }
+}
